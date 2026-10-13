@@ -3,7 +3,7 @@
 Exam seating for Kerala schools: classrooms, classes and the exam timetable in;
 room charts, notice board, door sheets, question-paper counts, attendance
 sheets, an invigilation duty chart and a "find my seat" page out. Same look as
-[exam-seating-tkm](https://github.com/muhammedrinshidvpr-coder/exam-seating-tkm),
+[exam-seating-tkm](https://github.com/rinshidvp/exam-seating-tkm),
 built for how schools actually run exams.
 
 ## Run it

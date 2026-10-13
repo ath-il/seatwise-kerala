@@ -50,7 +50,7 @@ hundreds of random schools.
 
 ## Origin
 
-This project generalizes the [Smart Exam Seating Allocator](https://github.com/muhammedrinshidvpr-coder/exam-seating-tkm)
+This project generalizes the [Smart Exam Seating Allocator](https://github.com/rinshidvp/exam-seating-tkm)
 (a Streamlit app for one college) into a product any school can use. The look and the
 guide come from that repo; the seating engine, the school model and the exam workflow are new.
 

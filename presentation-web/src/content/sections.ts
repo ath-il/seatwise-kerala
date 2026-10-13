@@ -489,12 +489,12 @@ export const conclusion = {
   links: [
     {
       label: "Prototype (in progress)",
-      href: "https://github.com/muhammedrinshidvpr-coder/exam-seating-tkm",
-      text: "github.com/muhammedrinshidvpr-coder/exam-seating-tkm",
+      href: "https://github.com/rinshidvp/exam-seating-tkm",
+      text: "github.com/rinshidvp/exam-seating-tkm",
     },
     {
       label: "Full plan",
-      href: "https://github.com/muhammedrinshidvpr-coder/seatwise-kerala",
+      href: "https://github.com/rinshidvp/seatwise-kerala",
       text: "planning/ in this repository",
     },
   ],

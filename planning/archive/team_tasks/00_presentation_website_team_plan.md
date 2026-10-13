@@ -20,7 +20,7 @@ git commit -m "Add presentation website and team task plan"
 git push
 ```
 
-Confirm it shows up at `https://github.com/muhammedrinshidvpr-coder/seatwise-kerala` before telling anyone to start.
+Confirm it shows up at `https://github.com/rinshidvp/seatwise-kerala` before telling anyone to start.
 
 ## Why Start Here
 
@@ -97,7 +97,7 @@ git commit -m "your message"
 git push -u origin <your-branch-name>
 ```
 
-If you have push access to the GitHub repo, open a Pull Request into `main` and send the leader the PR link. If you don't have push access yet, ask the leader to add you as a collaborator on `https://github.com/muhammedrinshidvpr-coder/seatwise-kerala` first.
+If you have push access to the GitHub repo, open a Pull Request into `main` and send the leader the PR link. If you don't have push access yet, ask the leader to add you as a collaborator on `https://github.com/rinshidvp/seatwise-kerala` first.
 
 ## Branch Names
 

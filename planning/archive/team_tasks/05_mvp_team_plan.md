@@ -20,7 +20,7 @@ build — Next.js, Postgres, auth, row-level security). Given the timeline and t
 team is still learning, the scope is deliberately small:
 
 - Take the existing, working, single-college Streamlit tool
-  ([exam-seating-tkm](https://github.com/muhammedrinshidvpr-coder/exam-seating-tkm)),
+  ([exam-seating-tkm](https://github.com/rinshidvp/exam-seating-tkm)),
   already copied into [`app/`](../../app/) in this repo.
 - Replace its hardcoded constants (room capacity, max groups per room, bench layout,
   roll-number format) with values read from a **institution profile** picked at the
