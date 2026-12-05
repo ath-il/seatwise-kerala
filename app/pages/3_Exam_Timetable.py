@@ -129,7 +129,7 @@ with st.container(border=True):
     )
 
     for clash in clashes:
-        st.error(f"Exam clash detected: {clash}")
+        st.error(f"🚨 EXAM CLASH DETECTED\n\n{clash}", icon="🚨")
 
     if paper_list:
         summary = pd.DataFrame(
