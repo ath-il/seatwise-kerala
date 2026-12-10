@@ -69,4 +69,4 @@ above. It remains separate from the product in `app/`.
 
 ## Team
 
-4 members — Nafih, Rahandeep, Nirmal, and the project lead.
+5 members — Nafih, Rahandeep, Nirmal, Athil, and the project lead.
